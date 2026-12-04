@@ -76,6 +76,7 @@ My short-term goals:
 - GUI
 - Textures
 - Settings
+
 My long-term goals:
  
 - More enemies
