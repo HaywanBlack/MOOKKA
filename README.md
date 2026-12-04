@@ -1,15 +1,27 @@
 # MOOKKA
  
-MOOKKA is almost a cow simulator. Do the things a cow does every day, or maybe something more...
+**MOOKKA is almost a cow simulator. Do the things a cow does every day, or maybe something more...**
  
 I'm an IT student who decided to build a game from scratch in C in my free time. I wanted to make a simple and fun game to improve my skills and learn more about my current favorite programming language, C. That's why I didn't use AI to write the code, and I'm not using it now.
  
 Since I'm still learning, I know the code isn't well optimized and there is a lot I can improve. That's why I wanted to share the project on GitHub: perhaps someone with more experience would like to give me advice and help me level up my skills.
+
+
+
  
-## Preliminary notes
+***Preliminary notes***
  
-Before explaining the code, I want to apologize to everyone who isn't Italian for using Italian words in it. I will translate or explain in English everything I can. If you have any questions, feel free to ask anything: I'll be happy to answer. Sorry again!
- 
+*Before explaining the code, I want to apologize to everyone who isn't Italian for using Italian words in it. I will translate or explain in English everything I can. If you have any questions, feel free to ask anything: I'll be happy to answer. Sorry again!*
+
+
+
+![First time with multiple enemies on screen](MOOKKA/sreenshots/prima_volta_tanti_nemici.png)
+First time with multiple enemies on screen
+
+
+
+
+
 ## Features
  
 What's included:
@@ -70,7 +82,11 @@ My long-term goals:
 - More levels
 - Cutscenes
 - Music and sound effects
+
 These goals could change in the future, because maybe I'll have other ideas or find more bugs to fix.
+
+![Flying cow](MOOKKA/sreenshots/mucca_bug_stretchata.png)
+flying cow (funny bug), a little leak of the next update
  
 ## Project structure
  
